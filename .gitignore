@@ -1,0 +1,46 @@
+# Build outputs
+simulator
+simulator.exe
+*.exe
+*.out
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Visual Studio / MSVC
+.vs/
+*.sln
+*.slnx
+*.vcxproj.user
+*.vcxproj.filters
+x64/
+x86/
+Debug/
+Release/
+
+# Generated output and traces
+*.log
+*.trace
+output/
+
+# Archives and submitted course packages
+*.zip
+*.rar
+*.7z
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
