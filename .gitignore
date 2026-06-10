@@ -31,6 +31,12 @@ output/
 *.zip
 *.rar
 *.7z
+*.mp4
+*.mov
+*.avi
+
+# Local planning / screenshot drafts
+docs/
 
 # OS and editor files
 .DS_Store
@@ -43,4 +49,3 @@ desktop.ini
 *.tmp
 *.bak
 *.swp
-
