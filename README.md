@@ -161,32 +161,17 @@ Expected final highlights:
 .
 |-- README.md
 |-- .gitignore
-|-- docs/
-|   |-- REPOSITORY_GUIDE.md
-|   `-- screenshots/
 |-- examples/
 |   `-- program.asm
 `-- src/
     `-- main.c
 ```
 
-## Screenshots
+## Demo Video
 
-Screenshots can be added later to `docs/screenshots/` to make the execution trace easier to preview from GitHub.
+Watch the project walkthrough and simulator demonstration here:
 
-Recommended screenshots:
-
-1. `initial-load.png`: terminal output showing the loaded program and encoded instruction memory.
-2. `pipeline-cycle.png`: a mid-execution cycle showing Fetch, Decode, Execute, PC, registers, SREG, and memory updates.
-3. `hazard-stall.png`: output showing a data hazard stall, if using a program that triggers one.
-4. `branch-flush.png`: output showing a taken `BEQZ` or `JR` and the flushed pipeline stages.
-5. `final-state.png`: final state showing total cycles, registers, SREG, instruction memory, and data memory.
-
-Place them in this section like:
-
-```md
-![Pipeline cycle trace](docs/screenshots/pipeline-cycle.png)
-```
+[Processor Simulator Demo Video](https://drive.google.com/file/d/1jjz44teIfSVjsbP5RvrT4YW4n1rrs_Y3/view?usp=sharing)
 
 ## Algorithms and Data Structures
 
