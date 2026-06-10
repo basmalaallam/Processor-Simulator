@@ -5,7 +5,7 @@
 #include <stdint.h>
 
 /*
-    CSEN601 Processor Simulator - Package 4
+    8-Bit Pipelined Processor Simulator
     Harvard architecture, 3-stage pipeline: Fetch, Decode, Execute
 
     Compile:
@@ -27,7 +27,7 @@
 #define MAX_LINE_LENGTH 200
 #define MAX_CYCLES 10000
 
-/* Set this to 1 if your TA requires printing every single memory location. */
+/* Set this to 1 to print every single memory location. */
 #define PRINT_FULL_DATA_MEMORY 0
 #define PRINT_FULL_INSTRUCTION_MEMORY 1
 
@@ -262,7 +262,7 @@ static void updateFlagsADD(uint8_t firstValue, uint8_t secondValue, uint8_t calc
 static void updateFlagsSUB(uint8_t firstValue, uint8_t secondValue, uint8_t calculationResult) {
     int overflow = (((firstValue ^ secondValue) & (firstValue ^ calculationResult) & 0x80) != 0);
 
-    /* According to Package 4 notes, C is updated by ADD. SUB updates V, N, S, Z. */
+    /* SUB updates V, N, S, and Z; ADD is responsible for updating C. */
     setFlag(3, overflow);          /* V */
     updateNZ(calculationResult);   /* N and Z */
     updateSFromNV();               /* S */
@@ -773,7 +773,7 @@ static void printCycleState(void) {
 
 static void printInitialProgram(void) {
     printf("============================================================\n");
-    printf("Package 4 Processor Simulator\n");
+    printf("8-Bit Pipelined Processor Simulator\n");
     printf("Architecture: Harvard | Pipeline: Fetch, Decode, Execute\n");
     printf("Instruction Memory: 1024 x 16 | Data Memory: 2048 x 8\n");
     printf("Registers: R0-R63, 8 bits each | PC: 16 bits | SREG: 8 bits\n");
