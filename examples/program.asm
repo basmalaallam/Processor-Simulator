@@ -1,6 +1,6 @@
-// Sample Package 4 program
+// Sample processor program
 // Expected final state:
-// R1 = 15, R2 = 10, R3 = 15, R4 = 0, DataMemory[20] = 15
+// R1 = 15, R2 = 10, R3 = 0, R4 = 7, DataMemory[20] = 15
 
 LDI R1 5
 LDI R2 10
